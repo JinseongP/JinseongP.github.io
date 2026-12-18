@@ -1,6 +1,6 @@
 ---
 label: "C13"
-sort_weight: 25
+sort_weight: 26
 addendum: "Top Conf. (정보과학회 최우수)"
 title: "Redistributive Unlearning for One-Step Generators via Unbalanced Optimal Transport"
 authors: "Hyundo Choi, Junhyeong An, Hoseong Hwang, <strong><u>Jinseong Park</u></strong><sup>*</sup>, Jaewoong Choi<sup>*</sup>"

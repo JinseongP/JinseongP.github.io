@@ -1,6 +1,6 @@
 ---
-label: "C14"
-sort_weight: 26
+label: "C15"
+sort_weight: 28
 addendum: "Top Conf. (정보과학회 최우수)"
 title: "Time Series Constrained Sampling via Refining Trajectory-Level Control"
 authors: "Seungyun Lee, Jaewook Lee, <strong><u>Jinseong Park</u></strong><sup>*</sup>"

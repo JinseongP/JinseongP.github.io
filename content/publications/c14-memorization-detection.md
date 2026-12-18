@@ -1,6 +1,6 @@
 ---
-label: "C16"
-sort_weight: 28
+label: "C14"
+sort_weight: 27
 addendum: "Top Conf. (정보과학회 최우수)"
 title: "Memorization Detection in Diffusion Models via Text Embedding Interpolation"
 authors: "Changsu Shin, <strong><u>Jinseong Park</u></strong><sup>*</sup>, Sungyoon Lee<sup>*</sup>"
