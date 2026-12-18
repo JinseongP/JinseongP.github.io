@@ -84,6 +84,9 @@
                   {{ with .Params.addendum }}
                     <span class="pub-box-addendum" x-show="showRank" x-cloak>{{ . }}</span>
                   {{ end }}
+                  {{ with .Params.note }}
+                    <span class="pub-box-note">({{ . }})</span>
+                  {{ end }}
                   {{ with .Params.award }}
                     <span class="pub-box-addendum pub-box-award">🏆 {{ . }}</span>
                   {{ end }}

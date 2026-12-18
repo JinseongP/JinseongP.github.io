@@ -619,6 +619,7 @@ img { max-width: 100%; height: auto; display: block; }
   border-radius: 4px;
   padding: 0.1rem 0.45rem;
 }
+.pub-box-note { font-size: 0.8rem; color: var(--color-text-muted); }
 .pub-box-award {
   color: #b45309;
   background: #fef3c7;
