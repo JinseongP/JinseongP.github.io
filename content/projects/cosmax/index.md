@@ -1,13 +1,13 @@
 ---
-title: "Prediction and Generative AI for Color Cosmetics"
+title: "Prediction and Generative Neural Networks for Color Cosmetics"
 summary: "Develop generative neural networks for predicting colors in cosmetic manufacture."
 logo: "/images/project/cosmax.png"
 status: "Completed"
 project_type: "Industry"
 category: "project"
-period: "Dec 2023 – Sep 2024"
+period: "Dec 2023 – Feb 2024, Jun 2024 – Sep 2024"
 partner: "COSMAX (코스맥스)"
-role: "Researcher"
+role: "Lead Researcher"
 weight: 1
 news_coverage:
   - source: "조선일보"

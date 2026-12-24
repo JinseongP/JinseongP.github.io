@@ -7,6 +7,6 @@ authors: "Changsu Shin, <strong><u>Jinseong Park</u></strong><sup>*</sup>, Sungy
 venue: "International Conference on Learning Representations (ICLR), 2027"
 year: 2027
 pub_type: "conference"
-note: "Prior version in W4"
+note: "Prior version in W3"
 paper_url: "https://openreview.net/forum?id=kz4LsXfdX1"
 ---
